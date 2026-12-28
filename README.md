@@ -101,7 +101,7 @@ The unit tests use Swift Testing. Run them from Xcode with Product > Test (⌘U)
 
 ## Thanks for looking!
 
-_If you like what you see_ [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/pawong)
+_If you like what you see_ <a href="https://www.buymeacoffee.com/pwong"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="37"></a>
 
 **VistaClock** © 2026, Mazookie, LLC. Released under the [MIT License](LICENSE).
 
